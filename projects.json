@@ -1,0 +1,537 @@
+[
+  {
+    "id": "taskbidder",
+    "title": "TaskBidder",
+    "module": "COM668 Computing Project",
+    "year": "2026",
+    "category": "Software",
+    "status": "Implemented academic application",
+    "summary": "A peer-to-peer task marketplace with real-time negotiation and a simulated escrow workflow.",
+    "problem": "Connect local customers and workers while making bids, communication and transaction states easier to follow.",
+    "approach": [
+      "Designed Django models for tasks, bids, messages, reviews, disputes and transaction records.",
+      "Built WebSocket negotiation with delivery/read receipts, typing indicators and live notifications.",
+      "Added task maps, bid comparison, saved tasks, profiles, availability and PDF receipts."
+    ],
+    "outcomes": [
+      "Created a working local application with separate customer and worker journeys, from task posting to bid acceptance and receipt generation.",
+      "The assessment build records 12 passing Django tests for account, bidding, escrow, watchlist and route behaviour, plus manual two-browser chat and read-receipt checks."
+    ],
+    "technologies": [
+      "Python",
+      "Django 6",
+      "Django Channels",
+      "Daphne",
+      "SQLite",
+      "JavaScript",
+      "Leaflet",
+      "Chart.js",
+      "ReportLab"
+    ],
+    "limitations": "Escrow is simulated; no real payment processing. Local channel layer is in-memory; production Redis and database configuration would be a separate step.",
+    "repo": "https://github.com/MatheeshaWishmal/task-bidder",
+    "role": "Individual coursework",
+    "visual": [
+      "Task posts",
+      "TaskBidder",
+      "Worker bids"
+    ]
+  },
+  {
+    "id": "carenexus",
+    "title": "CareNexus Hospital Explorer & API",
+    "module": "COM661 Full-stack Strategies and Development",
+    "year": "2026",
+    "category": "Software",
+    "status": "Implemented academic application",
+    "summary": "Angular hospital explorer backed by a Flask and MongoDB REST API.",
+    "problem": "Make structured hospital locations, bed capacity and department information searchable through an API and browser interface.",
+    "approach": [
+      "Generated a synthetic 100-hospital dataset with GeoJSON locations, nested bed capacities and department records.",
+      "Implemented JWT login, password hashing, CRUD, pagination, nearby search and department/wait-time filtering.",
+      "Created an Angular frontend with hospital list/detail, home/about/contact and login components."
+    ],
+    "outcomes": [
+      "Delivered an Angular browser interface and a Flask/MongoDB API for a synthetic hospital directory.",
+      "The recorded Postman run shows 12 passing assertions, covering the API responses exercised in that collection."
+    ],
+    "technologies": [
+      "Python",
+      "Flask",
+      "MongoDB",
+      "PyMongo",
+      "JWT",
+      "Angular",
+      "TypeScript",
+      "Postman"
+    ],
+    "limitations": "Coursework uses synthetic hospital records and a local MongoDB runtime. This is an academic explorer, not a live NHS service. Source remains in a private academic repository.",
+    "repo": null,
+    "role": "Individual coursework",
+    "images": [
+      [
+        "assets/carenexus-api-tests.png",
+        "Recorded Postman API test run with 12 passing assertions."
+      ]
+    ],
+    "visual": [
+      "Angular",
+      "CareNexus",
+      "Flask API"
+    ]
+  },
+  {
+    "id": "aetherlens",
+    "title": "AetherLens",
+    "module": "COM682 Cloud Native Development",
+    "year": "2026",
+    "category": "Cloud",
+    "status": "Implemented prototype & cloud integration code",
+    "summary": "A multimedia sharing prototype with an Azure Functions API and cloud storage integration paths.",
+    "problem": "Separate media, metadata and user data so a photography-sharing service can be designed for elastic cloud use.",
+    "approach": [
+      "Built a static HTML/CSS/JavaScript frontend and Azure Functions v4 API.",
+      "Implemented register/login, asset CRUD, audit and health routes.",
+      "Added Azure Blob, Cosmos DB, Azure SQL, AI Vision and Application Insights integration code with a local-data fallback."
+    ],
+    "outcomes": [
+      "Implemented service-integration code and a GitHub Actions deployment workflow in the public repository.",
+      "Evaluated cold starts, consistency, scalability and vendor lock-in in the coursework presentation."
+    ],
+    "technologies": [
+      "Node.js",
+      "JavaScript",
+      "Azure Functions",
+      "Azure Blob Storage",
+      "Cosmos DB",
+      "Azure SQL",
+      "Azure AI Vision",
+      "GitHub Actions"
+    ],
+    "limitations": "The repository includes cloud-integration code and configuration; a successful production Azure deployment is not claimed. The screenshot shows an earlier browser-storage prototype, which differs from the later API implementation.",
+    "repo": "https://github.com/MatheeshaWishmal/Cloud-Native-Development-AetherLens",
+    "role": "Individual coursework",
+    "images": [
+      [
+        "assets/aetherlens-upload.png",
+        "Earlier AetherLens upload interface prototype; this screenshot does not demonstrate an Azure deployment."
+      ]
+    ],
+    "visual": [
+      "Browser",
+      "Functions API",
+      "Media storage"
+    ]
+  },
+  {
+    "id": "micro-gait",
+    "title": "Pre-Fall Micro-Gait Fatigue Wearable",
+    "module": "COM683 Edge and Embedded Intelligence",
+    "year": "2026",
+    "category": "Embedded",
+    "status": "Implemented feasibility prototype",
+    "summary": "An ankle-mounted ESP32 wearable that classifies resting, stable walking and simulated fatigue-like gait locally.",
+    "problem": "Explore whether low-cost inertial sensing and TinyML can recognise gait changes without cloud inference.",
+    "approach": [
+      "Combined ESP32, MPU6050 six-axis IMU and OLED display with 50 Hz sampling.",
+      "Collected 15 labelled sessions and approximately 46,000 sensor rows, producing 911 two-second windows.",
+      "Compared logistic regression, random forest, a custom 1D CNN and an Edge Impulse neural network; exported quantised INT8 inference."
+    ],
+    "outcomes": [
+      "Built the ESP32/IMU/OLED prototype and exported a quantised model for local inference. The final presentation reports approximately 8 ms DSP processing and 1 ms inference.",
+      "Compared models and assessed held-out sessions, including class confusion and practical limits of the sensor setup."
+    ],
+    "technologies": [
+      "ESP32",
+      "MPU6050",
+      "C++",
+      "Edge Impulse",
+      "TinyML",
+      "INT8",
+      "Python",
+      "OLED"
+    ],
+    "limitations": "Feasibility study with one participant and deliberately simulated fatigue. It is not clinically validated and does not establish fall prediction. The USB-powered prototype has no measured battery-life result.",
+    "repo": null,
+    "role": "Individual coursework",
+    "images": [
+      [
+        "assets/prefall-hardware.jpg",
+        "Actual coursework hardware: ESP32, MPU6050 inertial sensor and OLED display."
+      ],
+      [
+        "assets/prefall-imu-traces.png",
+        "Recorded traces for resting, stable walking and simulated fatigue-like walking."
+      ],
+      [
+        "assets/prefall-validation.png",
+        "Coursework model validation. These results are specific to the small experimental dataset."
+      ]
+    ],
+    "visual": [
+      "IMU data",
+      "TinyML",
+      "OLED feedback"
+    ]
+  },
+  {
+    "id": "phishing-ml",
+    "title": "Website Phishing Classification",
+    "module": "CMP330 Data Analytics — Assessment 2",
+    "year": "2025",
+    "category": "Data",
+    "status": "Implemented analysis",
+    "summary": "An R workflow comparing machine-learning classifiers on website-phishing data.",
+    "problem": "Compare classification approaches and inspect feature relationships rather than relying on one accuracy score.",
+    "approach": [
+      "Loaded ARFF data and explored 1,353 labelled examples across three classes.",
+      "Used an 80/20 split to compare multinomial logistic regression, kNN, C5.0, Naive Bayes and a linear SVM.",
+      "Produced confusion matrices, feature-information plots and cross-validated Naive Bayes tuning."
+    ],
+    "outcomes": [
+      "The coursework split produced 87.45% test accuracy for the linear SVM and 85.61% for multinomial logistic regression.",
+      "Examined confusion matrices and class-wise sensitivity to identify weaker minority-class performance."
+    ],
+    "technologies": [
+      "R",
+      "caret",
+      "ggplot2",
+      "RWeka",
+      "C50",
+      "kernlab",
+      "Naive Bayes"
+    ],
+    "limitations": "Reported results describe this coursework dataset/split only; no claim of deployment or real-world phishing protection.",
+    "repo": null,
+    "role": "Individual coursework",
+    "visual": [
+      "ARFF data",
+      "R models",
+      "Evaluation"
+    ]
+  },
+  {
+    "id": "15from3",
+    "title": "15from3 Card Game",
+    "module": "Java / object-oriented programming coursework",
+    "year": "2025",
+    "category": "Software",
+    "status": "Implemented console application",
+    "summary": "A modular Java card game supporting human and computer players, rounds, replay and persistent high scores.",
+    "problem": "Translate a rule-based card game into maintainable classes and reliable scoring logic.",
+    "approach": [
+      "Separated Card, Deck, Player, Game and HighScoreManager responsibilities.",
+      "Used ArrayList structures, shuffling, three-card combination search and flexible Ace scoring.",
+      "Added input validation, replay records and file-based top-five scores."
+    ],
+    "outcomes": [
+      "Implemented human/computer play, multi-player rounds, replay and a persistent top-five score list.",
+      "Documented deck exhaustion, Ace handling, computer decisions and one-to-six-player test scenarios; included a JUnit scoring example."
+    ],
+    "technologies": [
+      "Java",
+      "OOP",
+      "ArrayList",
+      "File I/O",
+      "JUnit"
+    ],
+    "limitations": "A console application for coursework. The archived testing document is available, but the original suite has not been rerun for this portfolio update.",
+    "repo": null,
+    "role": "Individual coursework",
+    "visual": [
+      "Players",
+      "Game logic",
+      "High scores"
+    ]
+  },
+  {
+    "id": "mw-shop",
+    "title": "MW Fruit Shop",
+    "module": "COM109 Client-Side Development — CW1 & CW2",
+    "year": "2024",
+    "category": "Software",
+    "status": "Implemented frontend prototype",
+    "summary": "A multi-page grocery shop interface built with HTML, CSS and JavaScript.",
+    "problem": "Create a clear shopping journey while practising forms, navigation and client-side interactions.",
+    "approach": [
+      "Built home, product browsing, sign-in, contact, feedback and checkout pages.",
+      "Separated HTML, CSS and JavaScript in the CW2 iteration.",
+      "Added image-slider behaviour and client-side form validation."
+    ],
+    "outcomes": [
+      "Produced a multi-page storefront and extended it in a second coursework iteration with shopping and checkout views.",
+      "Practised separating structure, styling and behaviour, with form validation and image-slider interactions."
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "limitations": "Client-side demo; no verified server-side authentication, order fulfilment or payment processing.",
+    "repo": null,
+    "role": "Individual coursework",
+    "visual": [
+      "Browse",
+      "MW Shop",
+      "Checkout UI"
+    ]
+  },
+  {
+    "id": "yacht-database",
+    "title": "Yacht Charter Database",
+    "module": "COM106 Introduction to Databases",
+    "year": "2024",
+    "category": "Data",
+    "status": "Database design & SQL coursework",
+    "summary": "Relational database coursework modelling customers, yachts, charters, ports and port visits.",
+    "problem": "Represent charter bookings and yacht movements using entities, relationships and SQL.",
+    "approach": [
+      "Created an ER model with cardinality and participation justifications.",
+      "Mapped the model to relational tables, keys and datatype choices.",
+      "Discussed normalisation, assumptions and model limitations alongside SQL coursework."
+    ],
+    "outcomes": [
+      "Produced an entity-relationship model and relational schema for customers, yachts, bookings, ports and visits.",
+      "Explained keys, relationships and design assumptions, supported by table-creation and query exercises."
+    ],
+    "technologies": [
+      "SQL",
+      "Relational modelling",
+      "ER diagrams",
+      "Normalisation"
+    ],
+    "limitations": "Academic schema with documented assumptions; no production booking or billing system.",
+    "repo": null,
+    "role": "Individual coursework",
+    "visual": [
+      "ER model",
+      "SQL schema",
+      "Queries"
+    ]
+  },
+  {
+    "id": "helabus",
+    "title": "Helabus Transport Innovation",
+    "module": "COM188 Innovation in Society",
+    "year": "2024",
+    "category": "Design",
+    "status": "Group research & business concept",
+    "summary": "A sustainable public-transport concept developed through a business model canvas and PESTLE analysis.",
+    "problem": "Consider how accessible transport services could combine journey information, ticketing and sustainable operation in Sri Lanka.",
+    "approach": [
+      "Analysed stakeholder partnerships, customer segments, value proposition and service channels.",
+      "Mapped cost structure, revenue streams and operational resources.",
+      "Examined political, economic, social, technological, legal and environmental factors."
+    ],
+    "outcomes": [
+      "Contributed to a group business-model canvas, PESTLE analysis and written transport-service proposal."
+    ],
+    "technologies": [
+      "Business Model Canvas",
+      "PESTLE",
+      "Stakeholder analysis",
+      "Research"
+    ],
+    "limitations": "Conceptual group work; digital ticketing, tracking and route optimisation are proposals rather than implemented services.",
+    "repo": null,
+    "role": "Group coursework contributor",
+    "visual": [
+      "People",
+      "Helabus",
+      "Service model"
+    ]
+  },
+  {
+    "id": "food-donation",
+    "title": "Food Donation & Volunteer Platform Planning",
+    "module": "COM435 Software Product Planning",
+    "year": "2025",
+    "category": "Design",
+    "status": "Requirements & delivery planning",
+    "summary": "Agile planning coursework for a platform connecting volunteers and non-profit organisations.",
+    "problem": "Translate stakeholder needs into a scoped MVP and a deliverable sprint plan.",
+    "approach": [
+      "Documented user stories and Given/When/Then acceptance criteria.",
+      "Considered functional and technical risks through spike stories.",
+      "Worked on story mapping, sprint tasks, test cases, reviews and retrospectives."
+    ],
+    "outcomes": [
+      "Developed requirements and sprint-planning work for volunteer and non-profit workflows, including acceptance criteria and test-case thinking."
+    ],
+    "technologies": [
+      "Agile",
+      "User stories",
+      "Acceptance criteria",
+      "Trello",
+      "Story mapping"
+    ],
+    "limitations": "Requirements and delivery-planning coursework; a completed production platform is not claimed.",
+    "repo": null,
+    "role": "Group coursework contributor",
+    "visual": [
+      "Stakeholders",
+      "User stories",
+      "Sprint plan"
+    ]
+  },
+  {
+    "id": "wireshark-dos",
+    "title": "DoS Traffic & Packet Header Analysis",
+    "module": "System Security coursework",
+    "year": "2025",
+    "category": "Security",
+    "status": "Traffic-analysis coursework",
+    "summary": "Wireshark analysis of suspicious TCP traffic and IP/TCP packet headers.",
+    "problem": "Use packet-level evidence to distinguish normal connection behaviour from SYN-flood patterns.",
+    "approach": [
+      "Applied SYN-without-ACK display filters and examined incomplete TCP handshakes.",
+      "Used IPv4 Conversations and I/O graphs to compare traffic volume and timing.",
+      "Documented IP and TCP header analysis and mitigation recommendations."
+    ],
+    "outcomes": [
+      "Explained a suspected SYN-flood pattern using packet filters, connection behaviour and traffic graphs.",
+      "Documented IP/TCP header inspection and recommendations for mitigating abnormal traffic."
+    ],
+    "technologies": [
+      "Wireshark",
+      "TCP/IP",
+      "Packet analysis",
+      "Display filters"
+    ],
+    "limitations": "Coursework capture interpretation; no claim of real incident response or professional security operations.",
+    "repo": null,
+    "role": "Individual coursework",
+    "visual": [
+      "Packets",
+      "Wireshark",
+      "Findings"
+    ]
+  },
+  {
+    "id": "tls-analysis",
+    "title": "SSL/TLS Handshake & PKI Analysis",
+    "module": "COM301 / CMP301 Computer Networking — CW2",
+    "year": "2025",
+    "category": "Security",
+    "status": "Group technical presentation",
+    "summary": "A group study of TLS handshakes, certificates and encrypted traffic using Wireshark.",
+    "problem": "Explain how authentication, key exchange and encryption work together in a TLS session.",
+    "approach": [
+      "Researched PKI, certificate authorities, symmetric/asymmetric cryptography, hashing and signatures.",
+      "Inspected ClientHello, ServerHello and certificate messages using Wireshark filters.",
+      "Presented protocol stages and security implications."
+    ],
+    "outcomes": [
+      "Contributed to a group technical presentation connecting TLS protocol stages with packet-inspection examples."
+    ],
+    "technologies": [
+      "TLS",
+      "PKI",
+      "Wireshark",
+      "Cryptography"
+    ],
+    "limitations": "Educational protocol analysis rather than a security product or professional audit.",
+    "repo": null,
+    "role": "Group coursework contributor",
+    "visual": [
+      "ClientHello",
+      "TLS / PKI",
+      "Encrypted data"
+    ]
+  },
+  {
+    "id": "ai-ethics",
+    "title": "Ethics of Artificial Intelligence",
+    "module": "University research presentation",
+    "year": "2024",
+    "category": "Design",
+    "status": "Research presentation",
+    "summary": "A presentation examining privacy, bias, automation and accountability in AI.",
+    "problem": "Discuss how AI systems can create social harms and what responsible design can address.",
+    "approach": [
+      "Considered data privacy, discrimination, job displacement and black-box decisions.",
+      "Outlined encryption, access control, transparency, bias review and workforce-support responses."
+    ],
+    "outcomes": [
+      "Presented ethical issues and practical mitigation ideas covering privacy, bias, transparency and the effects of automation."
+    ],
+    "technologies": [
+      "Research",
+      "AI ethics",
+      "Privacy",
+      "Responsible technology"
+    ],
+    "limitations": "Research and communication exercise; not an implemented fairness-auditing system.",
+    "repo": null,
+    "role": "Individual coursework",
+    "visual": [
+      "Impacts",
+      "AI ethics",
+      "Mitigations"
+    ]
+  },
+  {
+    "id": "python-foundations",
+    "title": "Python Programming Foundations",
+    "module": "COM161 Software Development I",
+    "year": "2024",
+    "category": "Software",
+    "status": "Laboratory exercises",
+    "summary": "A set of introductory Python exercises covering input, decisions, repetition and functions.",
+    "problem": "Develop reliable programming fundamentals through small focused problems.",
+    "approach": [
+      "Practised reading input, numeric processing and conditional logic.",
+      "Completed repetition and function exercises in weekly practical folders.",
+      "Worked with basic pseudocode and introductory file/error-handling material."
+    ],
+    "outcomes": [
+      "Completed focused Python practicals for numerical processing, decisions, loops and reusable functions."
+    ],
+    "technologies": [
+      "Python",
+      "Pseudocode",
+      "Control flow",
+      "Functions"
+    ],
+    "limitations": "Grouped introductory exercises rather than a single deployed application.",
+    "repo": null,
+    "role": "Individual coursework",
+    "visual": [
+      "Inputs",
+      "Python",
+      "Functions"
+    ]
+  },
+  {
+    "id": "api-practicals",
+    "title": "Python API Practicals",
+    "module": "Python / introductory API exercises",
+    "year": "Coursework",
+    "category": "Software",
+    "status": "Implemented practical exercises",
+    "summary": "Small Python exercises for consuming weather data and serving a JSON business directory.",
+    "problem": "Practise both sides of a web API: sending parameterised requests and exposing structured responses.",
+    "approach": [
+      "Built a city-based OpenWeather request client using requests, JSON responses and HTTP status checks.",
+      "Created Flask GET endpoints for a business list and individual business details."
+    ],
+    "outcomes": [
+      "Implemented a weather-request client and small Flask routes returning JSON business records."
+    ],
+    "technologies": [
+      "Python",
+      "requests",
+      "Flask",
+      "JSON",
+      "HTTP"
+    ],
+    "limitations": "Small local learning exercises, not a deployed service.",
+    "repo": null,
+    "role": "Individual practical work",
+    "visual": [
+      "HTTP client",
+      "Flask",
+      "JSON data"
+    ]
+  }
+]

@@ -1,14 +1,19 @@
-# Matheesha Wishmal Liyanage — Portfolio
+# Matheesha Wishmal Liyanage Portfolio
 
-Professional portfolio for a Computing Systems graduate with experience across IT support, Microsoft technologies, cloud engineering and full-stack development.
+Live: https://matheeshawishmal.github.io/
 
-Live site: [matheeshawishmal.github.io](https://matheeshawishmal.github.io/)
+Updated December 2026 with current work history, First-Class Honours and a complete evidence-grounded university catalogue.
 
-## Highlights
+## Content
 
-- Responsive, accessible single-page design
-- Project portfolio with verified public repository links
-- Experience, skills, education and certification sections
-- Downloadable CV
-- SEO, structured data and social sharing metadata
-- Lightweight HTML, CSS and JavaScript with no external runtime dependencies
+- 15 distinct university projects and practical collections, each with its own static case-study page
+- Search and category filters, accessible navigation and responsive layouts
+- Actual coursework screenshots with contextual captions
+- Updated two-page CV, four-page project catalogue and combined six-page download
+- Existing certificate links and CV URL preserved
+
+## Maintenance
+
+Edit `projects.json` and the shared layouts in `build_portfolio.py`, then run `python build_portfolio.py`. Static pages are committed for GitHub Pages; no build step or external runtime dependencies are required. The project catalogue keeps group work, research, local prototypes and implementation limitations explicit. Do not publish private university reports, keys or identifiable data.
+
+Serve locally with `python -m http.server 8765`. GitHub Pages publishes `main` from the repository root.
